@@ -4,7 +4,8 @@ const MomentLocalesPlugin = require("moment-locales-webpack-plugin"); // for mom
 const PreloadWebpackPlugin = require("@vue/preload-webpack-plugin");
 
 module.exports = {
-  publicPath: "/",
+  publicPath:
+    process.env.NODE_ENV === "production" ? "/vue-boilerplate/" : "/",
   runtimeCompiler: true,
   productionSourceMap: process.env.NODE_ENV !== "production",
   crossorigin: "use-credentials",
