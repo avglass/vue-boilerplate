@@ -10,6 +10,12 @@ module.exports = {
   productionSourceMap: process.env.NODE_ENV !== "production",
   crossorigin: "use-credentials",
   lintOnSave: true,
+  pwa: {
+    workboxOptions: {
+      skipWaiting: true,
+      clientsClaim: true,
+    },
+  },
   configureWebpack: (config) => {
     if (process.env.NODE_ENV === "development") {
       config.devtool = "source-map";
