@@ -9,7 +9,6 @@
         rel="noopener noreferrer"
         >Venmo: @aglassofwater</a
       >
-      <span class="divider">|</span>
       <a
         class="donate-link"
         href="https://cash.app/$avglasss"

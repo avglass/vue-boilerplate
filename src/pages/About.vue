@@ -1,7 +1,6 @@
 <template>
   <div class="about">
     <Navbar />
-    <p>If you were given this URL, you've offended me, and I will be seeking financial reparations. </p>
     <p>Pay up, or face the claws.</p>
 
     <Footer />
@@ -20,3 +19,9 @@ export default {
   },
 };
 </script>
+<style scoped>
+
+p{
+  padding: 10px 0;
+}
+</style>
